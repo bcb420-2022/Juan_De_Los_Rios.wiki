@@ -3,7 +3,7 @@
 1. download and install docker
 2. create a new image and container from the bcb420 Dockerfile
 
-Time estimated: 1hr; Time taken: 1hr
+Time estimated: 1hr; Time taken: 1hr.  
 Date started: 12-01-2022; Date completed: 12-01-2022
 
  ## Progress
