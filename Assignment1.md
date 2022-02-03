@@ -11,8 +11,10 @@ Date started: 01-02-2022; Date completed:
  ## Progress
 
 1. Used Docker to run BCB420 image and accessed it on localhost:8787
-2. Removed time limit on downloads to be able to retrieve GEOmetadb.sqlite
-3. Downloaded GEOmetadb.sqlite file and searched GEO for dataset that matched specifications of the assignment
+2. Removed time limit on downloads to be able to retrieve GEOmetadb.sqlite   
+  `options(timeout = 0)`
+3. Downloaded GEOmetadb.sqlite file and searched GEO for dataset that matched specifications of the assignment.   
+`con <- DBI::dbConnect(RSQLite::SQLite(), 'GEOmetadb.sqlite')`
 
 
  ## Result
