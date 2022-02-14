@@ -5,8 +5,8 @@
 3. Apply normalization
 4. Interpret and document data
 
-Time estimated: 10hr; Time taken: .  
-Date started: 01-02-2022; Date completed: 
+Time estimated: 10hr; Time taken: 24hr+.  
+Date started: 01-02-2022; Date completed: 13-02-2022 
 
  ## Progress
 
@@ -22,10 +22,13 @@ Date started: 01-02-2022; Date completed:
   `keep = rowSums(cpms > 1) >= 5`         
 7. Researched HUGO symbols to confirm genes were properly labeled in downloade dataset
 8. Researched assigned papers on normalization methods to decide which one to utilize for downloaded dataset. Ultimately decided on TMM method.
+9. Utilized RNotebook functions to Knit code into an HTML file
 
  ## Result
 
-
+1. Created RNotebook that downloads supplementary files from desired GSE, then filters, cleans, and normalizes data from those files. 
+2. Created HTML link to Notebook: file:///Users/juandelosrios/Documents/BCB420/assignment1DeLosRios.html
 
  ## Conclusion
 
+Manipulating data we receive and ensuring that it meets certain standards of quality allows us to make future analysis that much more impactful by removing statistically insignificant data and misleading variation caused by biological and mechanical functions.
