@@ -23,11 +23,12 @@ Date started: 01-02-2022; Date completed: 13-02-2022
 7. Researched HUGO symbols to confirm genes were properly labeled in downloade dataset
 8. Researched assigned papers on normalization methods to decide which one to utilize for downloaded dataset. Ultimately decided on TMM method.
 9. Utilized RNotebook functions to Knit code into an HTML file
+10. Looked into further methods to optimize transfer of dataset into data frame since it currently takes roughly half an hour. Best method would have been to filter data prior to transfer, but I was not able to find a way to subset the data in the format it came in.
 
  ## Result
 
 1. Created RNotebook that downloads supplementary files from desired GSE, then filters, cleans, and normalizes data from those files. 
-2. Created HTML link to Notebook: file:///Users/juandelosrios/Documents/BCB420/assignment1DeLosRios.html
+2. Created HTML link to Notebook: https://github.com/bcb420-2022/Juan_De_Los_Rios/blob/main/assignment1DeLosRios.html
 
  ## Conclusion
 
