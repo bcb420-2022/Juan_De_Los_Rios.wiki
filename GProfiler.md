@@ -45,3 +45,6 @@ Given the number of top terms relating to the immune system, in particular the a
 
 **6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?**  
 TFEC is associated with the protein binding and positive regulation by the cell in response to stress pathways. 
+
+ ## References  
+1. Uku Raudvere, Liis Kolberg, Ivan Kuzmin, Tambet Arak, Priit Adler, Hedi Peterson, Jaak Vilo: g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update) Nucleic Acids Research 2019; doi:10.1093/nar/gkz369 [PDF]. 
