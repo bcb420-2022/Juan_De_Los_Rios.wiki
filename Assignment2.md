@@ -18,7 +18,7 @@ Date started: 07-03-2022; Date completed:
 6. Generated heatmap for top hits from differential expression analysis.  
 7. Used GProfiler to perform over-representation analysis on thresholded list of genes. Researched how to insert images from computer into Rmarkdown files and collected results from ORA using website's PNG feature.
 8. Researched different papers that have discussed the impact of hypoglycaemia on human primary astrocytes to see if any supported results from analysis.
-9. Created bib file and set up Rmarkdown document to utilize bibtext feature for citations. Had to research how to create .bib files using knitr package.
+9. Created bib file and set up Rmarkdown document to utilize bibtext feature for citations. Had to research how to generate citations for R packages in .bib files using knitr package.
 
  ## Result
 
