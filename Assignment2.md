@@ -22,7 +22,8 @@ Date started: 07-03-2022; Date completed:
 
  ## Result
 
-
+1. Created RNotebook that takes normalized counts from Assignment 1 and performs a Differential Expression and Over-representation analysis on the dataset.
+2. Included interpretation of aforementioned analysis results in notebook.
 
  ## Conclusion
-
+1. Differential Expression and Over-representation analyses are incredibly varied subjects with a multitude of approaches. No universal method exists that serves as the best fit for each type of analysis, so one must research the different options available to them and tailor them to the data they are analyzing.
