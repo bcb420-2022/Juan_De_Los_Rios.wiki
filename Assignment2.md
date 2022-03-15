@@ -5,8 +5,8 @@
 3. Interpret data  
 4. Utilize Rmarkdown features to clean up final document  
 
-Time estimated: 10hr; Time taken: .  
-Date started: 07-03-2022; Date completed:  
+Time estimated: 10hr; Time taken: 16hr.  
+Date started: 07-03-2022; Date completed: 15-03-2022 
 
  ## Progress
 
