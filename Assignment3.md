@@ -26,4 +26,4 @@ Date started: 28-03-2022; Date completed: 04-04-2022
 2. Included interpretation of aforementioned analysis results in notebook.
 
  ## Conclusion
-1. 
+1. In addition to having learned about an alternative method for analyzing pathway enrichment, I now recognize the importance of being able to visualize those results through Cytoscape. Having the option to arrange and collapse a network for ease of interpretation, and possessing the ability to utilize apps like WikiPathways to explore certain pathways in more detail, allows for a much more comprehensive understanding of the gene expression in our dataset.
